@@ -55,7 +55,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # --- Load Dataset ---
-df = pd.read_csv(r'C:\Users\DELL\OneDrive\Desktop\streamlit\DSBI_dataset.csv')
+df = pd.read_csv("DSBI_dataset.csv")
 df.columns = df.columns.str.strip().str.replace(" ", "_").str.replace(r'[^\w]', '', regex=True)
 if 'Sr_No' in df.columns:
     df.drop(columns=['Sr_No'], inplace=True)
